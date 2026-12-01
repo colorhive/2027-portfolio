@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sample Work — Jessica Muñíz Witmer</title>
+    <meta
+      name="description"
+      content="Selected product, systems, and brand projects by Jessica Muñíz Witmer, 2019–2027."
+    />
+    <meta name="theme-color" content="#FBF9F4" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="wrap">
+        <a class="wordmark" href="index.html">Jessica Muñíz Witmer</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" data-menu>
+          <span class="skip">Menu</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M2 6h16M2 14h16" />
+          </svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a class="pill is-primary" href="work.html" aria-current="page">Sample Work</a>
+          <a class="pill" href="index.html#about">Resume</a>
+          <a class="pill" href="index.html#bookshelf">Bookshelf</a>
+          <a class="pill" href="index.html#contact">Contact</a>
+          <span class="status">AVAILABLE 2027</span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="wrap page-head" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Sample work · 2019 — 2027</p>
+          <h1 class="page-title" id="page-title">Work that grew.</h1>
+          <p class="page-intro">
+            Nine projects, four of them here. Each one started with a person standing in a field
+            they'd never been in before.
+          </p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects" data-filters>
+          <button class="pill" type="button" aria-pressed="true" data-filter="all">All work</button>
+          <button class="pill" type="button" aria-pressed="false" data-filter="product">Product</button>
+          <button class="pill" type="button" aria-pressed="false" data-filter="systems">Systems</button>
+          <button class="pill" type="button" aria-pressed="false" data-filter="brand">Brand</button>
+          <button class="pill" type="button" aria-pressed="false" data-filter="research">Research</button>
+        </div>
+      </section>
+
+      <div class="wrap projects">
+        <article class="project reveal" id="sunflower-trails" data-cats="product research">
+          <a class="project-cover" href="sunflower-trails.html" tabindex="-1" aria-hidden="true">
+            <img src="assets/images/sunflower-field.jpg" alt="" loading="lazy" />
+          </a>
+          <div class="project-copy">
+            <div class="card-meta meta"><span>01 — Product · Wayfinding</span><span>2027</span></div>
+            <h2 class="project-title">Sunflower Trails</h2>
+            <p class="lede">A field guide, a map, and a ticket booth that finally makes sense.</p>
+            <div class="tags"><span class="tag">Wayfinding</span><span class="tag">iOS</span><span class="tag">Field research</span></div>
+            <a class="view-link" href="sunflower-trails.html">View case study <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5" /></svg></a>
+          </div>
+        </article>
+
+        <article class="project is-flipped reveal" id="petal" data-cats="product brand">
+          <div class="project-cover">
+            <img src="assets/images/sunflower-close.jpg" alt="Close-up of a sunflower head" loading="lazy" />
+          </div>
+          <div class="project-copy">
+            <div class="card-meta meta"><span>02 — Product · Mobile</span><span>2026</span></div>
+            <h2 class="project-title">Petal</h2>
+            <p class="lede">Ten minutes of breathing, wrapped in warm type and one very calm yellow.</p>
+            <div class="tags"><span class="tag">iOS</span><span class="tag">Brand</span><span class="tag">Motion</span></div>
+            <span class="view-link is-soon">Case study coming soon</span>
+          </div>
+        </article>
+
+        <article class="project reveal" id="hive" data-cats="systems brand">
+          <div class="project-cover">
+            <div class="sys-cover is-xl" aria-hidden="true">
+              <div class="sys-top"><span>TYPE / COLOR / COMPONENTS</span></div>
+              <span class="sys-aa">Aa</span>
+              <div class="sys-bottom">
+                <span class="minis" style="padding: 0">
+                  <i style="background: var(--sun)"></i><i style="background: var(--sun-bright)"></i
+                  ><i style="background: var(--amber)"></i><i style="background: #f7faed"></i>
+                </span>
+                <span class="sys-note">V3 · 42 COMPONENTS · 118 TOKENS</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="card-meta meta"><span>03 — Systems · Brand</span><span>2025</span></div>
+            <h2 class="project-title">Hive Design System</h2>
+            <p class="lede">One type scale, 42 components, and a color system named after plants.</p>
+            <div class="tags"><span class="tag">Systems</span><span class="tag">Tokens</span><span class="tag">Docs</span></div>
+            <span class="view-link is-soon">Case study coming soon</span>
+          </div>
+        </article>
+
+        <article class="project is-flipped reveal" id="farm-trust" data-cats="brand">
+          <div class="project-cover">
+            <img src="assets/images/field-wide.jpg" alt="A wide sunflower field with a windmill on the horizon" loading="lazy" />
+          </div>
+          <div class="project-copy">
+            <div class="card-meta meta"><span>04 — Brand · Web</span><span>2024</span></div>
+            <h2 class="project-title">Maryland Farm Trust</h2>
+            <p class="lede">A civic site that reads like a letter from a neighbor, not a government form.</p>
+            <div class="tags"><span class="tag">Brand</span><span class="tag">Web</span><span class="tag">Copy</span></div>
+            <span class="view-link is-soon">Case study coming soon</span>
+          </div>
+        </article>
+      </div>
+
+      <section class="booking" aria-labelledby="booking-title">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow">Three projects a year</p>
+            <h2 class="booking-line" id="booking-title">Currently booking 2027.</h2>
+          </div>
+          <a class="btn btn-ink" href="index.html#contact">Start a project</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="wordmark" href="index.html">Jessica Muñíz Witmer</a>
+            <p>Product design &amp; color systems.<br />Maryland, 2027.</p>
+          </div>
+          <div class="footer-cols">
+            <div>
+              <h4>PAGES</h4>
+              <ul>
+                <li><a href="work.html">Sample work</a></li>
+                <li><a href="index.html#about">Resume</a></li>
+                <li><a href="index.html#bookshelf">Bookshelf</a></li>
+                <li><a href="index.html#about">About</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>ELSEWHERE</h4>
+              <ul>
+                <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+                <li><a href="https://www.are.na/" rel="noopener">Are.na</a></li>
+                <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>CONTACT</h4>
+              <ul>
+                <li><a href="mailto:jessica@colorhive.studio">Email</a></li>
+                <li><a href="mailto:jessica@colorhive.studio?subject=Newsletter">Newsletter</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2027 Jessica Muñíz Witmer</span>
+          <span>Grown in Maryland · Built with care</span>
+          <a class="to-top" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
