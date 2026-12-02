@@ -30,13 +30,10 @@
 }
 
 html {
-  height: 100%;
-  overflow: hidden;
+  scroll-behavior: smooth;
 }
 
 body {
-  height: 100%;
-  overflow: hidden;
   margin: 0;
   background: var(--paper);
   color: var(--ink);
@@ -47,10 +44,6 @@ body {
 img {
   display: block;
   max-width: 100%;
-}
-
-main {
-  height: 100%;
 }
 
 a {
