@@ -1,2 +1,2 @@
-# 2027-portfolio
+# jessica-witmer-design-portfolio
 Exploration of design portfolio
