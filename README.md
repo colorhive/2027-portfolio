@@ -1,2 +1,2 @@
-# jessica-witmer-design-portfolio
+# portfolio-explore
 Exploration of design portfolio
