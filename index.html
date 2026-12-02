@@ -1,21 +1,284 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jessica Muñiz Witmer — Product Designer</title>
+    <title>Jessica Muñíz Witmer — Product Designer</title>
     <meta
       name="description"
+      content="Jessica Muñíz Witmer is a Maryland product designer focused on design systems, wayfinding, and warm, clear experiences."
       content="Portfolio of Jessica Muñiz Witmer, product designer."
     />
+    <meta name="theme-color" content="#FBF9F4" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="wrap">
+        <a class="wordmark" href="index.html">Jessica Muñíz Witmer</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" data-menu>
+          <span class="skip">Menu</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M2 6h16M2 14h16" />
+          </svg>
+        </button>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a class="pill is-primary" href="work.html">Sample Work</a>
+          <a class="pill" href="resume.html">Resume</a>
+          <a class="pill" href="#bookshelf">Bookshelf</a>
+          <a class="pill" href="#contact">Contact</a>
+          <span class="status">AVAILABLE 2027</span>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="wrap hero" aria-labelledby="hero-title">
+        <figure class="hero-photo" style="margin: 0">
+          <img
+            src="assets/images/sunflower-close.jpg"
+            alt="A single sunflower in full bloom against a field of green leaves"
+            width="560"
+            height="620"
+          />
+          <figcaption class="caption">MARYLAND SUNFLOWER FIELD — JULY 2027</figcaption>
+        </figure>
+        <div class="hero-copy">
+          <p class="eyebrow">Product Designer · Design Systems · Maryland</p>
+          <h1 class="hero-title" id="hero-title">Hello!</h1>
+          <p class="hero-text">
+            I am a Product Designer inspired by the power of beautiful experiences to improve our
+            world, move businesses forward, and foster meaningful human connection.
+          </p>
+          <div class="actions">
+            <a class="btn btn-sun" href="work.html">View sample work</a>
+            <a class="btn btn-ghost" href="resume.html">Read résumé</a>
+          </div>
+          <p class="now">Now — Design lead at Hive Studio · 12 years in product</p>
+        </div>
+      </section>
+
+      <!-- Palette strip -->
+      <div class="palette" aria-label="Color palette">
+        <div class="swatch" style="background: var(--sun)"><span>SUNFLOWER</span><span>#FFD84A</span></div>
+        <div class="swatch" style="background: var(--sun-bright)"><span>BUTTER</span><span>#FFE85A</span></div>
+        <div class="swatch" style="background: var(--amber)"><span>AMBER</span><span>#E8A62A</span></div>
+        <div class="swatch is-dark" style="background: var(--sage)"><span>SAGE</span><span>#7E9161</span></div>
+      </div>
+
+      <!-- Selected work -->
+      <section class="wrap section" aria-labelledby="work-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 class="h2 work-title" id="work-title">Three projects, one obsession: making things grow.</h2>
+          </div>
+          <a class="arrow-link" href="work.html">
+            All sample work
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <path d="M2 8h12M9 3l5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="work-grid">
+          <a class="card reveal" href="sunflower-trails.html">
+            <div class="card-cover is-lg">
+              <img
+                src="assets/images/sunflower-field.jpg"
+                alt="Rows of sunflowers stretching across a farm field"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-meta meta"><span>01 — Product · Wayfinding</span><span>2027</span></div>
+            <h3 class="card-title is-lg"><span>Sunflower Trails</span></h3>
+            <p class="lede is-lg">
+              A seasonal field guide and wayfinding system for a 300-acre flower farm — from parking
+              lot to petal.
+            </p>
+          </a>
+
+          <div class="work-stack">
+            <a class="card reveal" href="work.html#petal">
+              <div class="card-cover is-sm">
+                <img src="assets/images/sunflower-close.jpg" alt="Close-up of a sunflower head" loading="lazy" />
+              </div>
+              <div class="card-meta meta"><span>02 — Product · Mobile</span><span>2026</span></div>
+              <h3 class="card-title"><span>Petal</span></h3>
+              <p class="lede">A ten-minute breathing app for people who hate breathing apps.</p>
+            </a>
+
+            <a class="card reveal" href="work.html#hive">
+              <div class="card-cover is-sm">
+                <div class="sys-cover" aria-hidden="true">
+                  <div class="sys-top"><span>COLORHIVE</span><span>DESIGN SYSTEM</span></div>
+                  <div class="sys-mid">
+                    <span class="sys-aa">Aa</span>
+                    <span class="minis">
+                      <i style="background: var(--sun)"></i><i style="background: var(--sun-bright)"></i
+                      ><i style="background: var(--amber)"></i><i style="background: #f7faed"></i>
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-meta meta"><span>03 — Systems · Brand</span><span>2025</span></div>
+              <h3 class="card-title"><span>Hive Design System</span></h3>
+              <p class="lede">One type scale, 42 components, zero purple gradients.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- How I work -->
+      <section class="values" aria-labelledby="values-title">
+        <div class="wrap section">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">How I work</p>
+              <h2 class="h2" id="values-title">Human need first. Business case second. Craft always.</h2>
+            </div>
+            <p class="values-note">
+              The same three lenses, every project — whether it's a checkout flow or a field map.
+            </p>
+          </div>
+          <div class="value-cols">
+            <div class="reveal">
+              <h3>Human</h3>
+              <ul>
+                <li>Curiosity</li>
+                <li>Meaning</li>
+                <li>Interest</li>
+                <li>Value</li>
+                <li>Delight</li>
+                <li>Accessibility</li>
+                <li>Diversity</li>
+              </ul>
+            </div>
+            <div class="reveal">
+              <h3>Business</h3>
+              <ul>
+                <li>Audience value</li>
+                <li>Impact</li>
+                <li>Outcomes</li>
+                <li>Mission</li>
+                <li>Strategy</li>
+                <li>Market fit</li>
+                <li>Revenue</li>
+              </ul>
+            </div>
+            <div class="reveal">
+              <h3>Design</h3>
+              <ul>
+                <li>Systems</li>
+                <li>Hierarchy</li>
+                <li>Quality</li>
+                <li>Taste</li>
+                <li>Branding</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="wrap section about" id="about" aria-labelledby="about-title">
+        <img
+          class="about-photo reveal"
+          src="assets/images/field-clouds.jpg"
+          alt="A sunflower field under a wide sky of summer clouds"
+          loading="lazy"
+        />
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2 class="h2" id="about-title">
+            I design products that feel like standing in a sunflower field: warm, clear, a little wild.
+          </h2>
+          <p class="lede">
+            Twelve years of product work across retail, health, and civic tech — the last six
+            building design systems that people actually use. I care about the boring parts: naming,
+            spacing, empty states, the second click.
+          </p>
+          <p class="lede" id="bookshelf">
+            Outside of work I grow things, take too many photos of the same sunflower, and teach a
+            small systems class in Baltimore.
+          </p>
+          <dl class="facts">
+            <div class="fact"><dt>BASED IN</dt><dd>Maryland, USA</dd></div>
+            <div class="fact"><dt>FOCUS</dt><dd>Product &amp; systems</dd></div>
+            <div class="fact"><dt>OPEN TO</dt><dd>Select 2027 projects</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="cta" id="contact" aria-labelledby="cta-title">
+        <div class="wrap">
+          <p class="eyebrow">Say hello</p>
+          <h2 class="cta-title" id="cta-title">Let's grow something together.</h2>
+          <p class="cta-body">
+            I take on three projects a year. Tell me what you're planting and I'll tell you honestly
+            whether I'm the right gardener.
+          </p>
+          <div class="actions">
+            <a class="btn btn-ink" href="mailto:jessica@colorhive.studio">jessica@colorhive.studio</a>
+            <a class="btn btn-ghost" href="mailto:jessica@colorhive.studio?subject=20-min%20intro">Book a 20-min intro</a>
+          </div>
+          <p class="cta-note">Usually replies within a day · No pitch decks, just a conversation.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="wordmark" href="index.html">Jessica Muñíz Witmer</a>
+            <p>Product design &amp; color systems.<br />Maryland, 2027.</p>
+          </div>
+          <div class="footer-cols">
+            <div>
+              <h4>PAGES</h4>
+              <ul>
+                <li><a href="work.html">Sample work</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="index.html#bookshelf">Bookshelf</a></li>
+                <li><a href="index.html#about">About</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>ELSEWHERE</h4>
+              <ul>
+                <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+                <li><a href="https://www.are.na/" rel="noopener">Are.na</a></li>
+                <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>CONTACT</h4>
+              <ul>
+                <li><a href="mailto:jessica@colorhive.studio">Email</a></li>
+                <li><a href="mailto:jessica@colorhive.studio?subject=Newsletter">Newsletter</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2027 Jessica Muñíz Witmer</span>
+          <span>Grown in Maryland · Built with care</span>
+          <a class="to-top" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
   <body>
     <main>
       <section class="split hero" id="hello">
