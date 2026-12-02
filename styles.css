@@ -334,7 +334,7 @@ button.pill {
 }
 .now {
   padding-top: 14px;
-  font: 400 12px var(--sans);
+  font: 400 1rem/1.5 var(--sans);
   color: var(--muted);
 }
 
@@ -530,7 +530,7 @@ button.pill {
   list-style: none;
   margin: 0;
   padding: 0;
-  font: 400 13px/26px var(--sans);
+  font: 400 1rem/28px var(--sans);
   color: #a9a391;
 }
 
@@ -639,7 +639,7 @@ dl.facts {
   margin-bottom: 10px;
 }
 .footer-brand p {
-  font: 400 12px/20px var(--sans);
+  font: 400 1rem/24px var(--sans);
   color: var(--muted);
 }
 .footer-cols {
@@ -937,7 +937,7 @@ dl.facts {
 .stat span {
   display: block;
   max-width: 250px;
-  font: 400 12px/18px var(--sans);
+  font: 400 1rem/24px var(--sans);
   color: var(--muted);
 }
 .process {
@@ -989,8 +989,8 @@ dl.facts {
   color: var(--honey);
 }
 .type-note {
-  font-size: 15px;
-  line-height: 23px;
+  font-size: 1rem;
+  line-height: 25px;
   color: var(--honey);
 }
 .type-swatches {
@@ -1196,7 +1196,7 @@ button.btn {
 }
 .edu dd {
   margin: 4px 0 0;
-  font: 400 12px/18px var(--sans);
+  font: 400 1rem/24px var(--sans);
   color: var(--muted);
 }
 .tools {
@@ -1233,7 +1233,7 @@ button.btn {
   margin-bottom: 14px;
 }
 .skill-grid p {
-  font: 400 13px/24px var(--sans);
+  font: 400 1rem/26px var(--sans);
   color: #a9a391;
 }
 
@@ -1264,8 +1264,8 @@ button.btn {
     line-height: 25px;
   }
   .job-list li {
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 1rem;
+    line-height: 25px;
   }
   .skill-grid {
     grid-template-columns: 1fr;
@@ -1461,8 +1461,8 @@ button.btn {
     letter-spacing: -2px;
   }
   .hero-text {
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 1rem;
+    line-height: 25px;
   }
   .actions {
     gap: 8px;
@@ -1517,8 +1517,8 @@ button.btn {
   }
   .card .lede,
   .card .lede.is-lg {
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 1rem;
+    line-height: 25px;
   }
   .sys-aa {
     font-size: 68px;
@@ -1537,8 +1537,8 @@ button.btn {
     height: 380px;
   }
   .lede {
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 1rem;
+    line-height: 25px;
   }
   .facts {
     gap: 18px 32px;
@@ -1555,8 +1555,8 @@ button.btn {
     letter-spacing: -1px;
   }
   .cta-body {
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 1rem;
+    line-height: 25px;
   }
 
   .footer-cols {
@@ -1577,8 +1577,8 @@ button.btn {
     line-height: 52px;
   }
   .page-intro {
-    font-size: 15px;
-    line-height: 23px;
+    font-size: 1rem;
+    line-height: 25px;
   }
   .projects {
     gap: 48px;
